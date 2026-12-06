@@ -141,13 +141,24 @@ I like startup-paced teams where one person can own a problem end to end: the da
 
 ## 📊 GitHub Stats
 
+<!-- <p align="center"> -->
+  <!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=chinmayy13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> -->
+  <!-- <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayy13&layout=compact&theme=tokyonight&hide_border=true" /> -->
+<!-- </p> -->
+
+<!-- <p align="center"> -->
+  <!-- <img src="https://streak-stats.demolab.com/?user=chinmayy13&theme=tokyonight&hide_border=true" /> -->
+<!-- </p> -->
+
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/> -->
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chinmayy13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayy13&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TanviBansal09&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanviBansal09&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=chinmayy13&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=TanviBansal09&theme=tokyonight&hide_border=true" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
