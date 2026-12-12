@@ -19,7 +19,7 @@ Before that, I compared AI chatbot answers for accuracy, relevance and clarity a
 Forecasts day-ahead electricity prices for the German market (DE-LU) and turns them into a simple trading signal. Data checks, 20+ features, XGBoost with time-series validation, and the OpenAI API to write the forecast up in plain language. MAE of about 2.27 €/MWh, better than a persistence baseline.<br>
 `Python` `XGBoost` `Pandas` `OpenAI API`
 
-**[DigiBoard](https://github.com/chinmayy13/Digi-board)**<br>
+**[DigiBoard](https://github.com/chinmayy13/Digi-board)** &nbsp;([live](https://digiboard-6mfv.onrender.com/))<br>
 A drawing board several people can use at once. Shapes, an eraser, undo and redo, image paste, live cursors and a room chat, all synced over WebSockets through a custom Express server.<br>
 `Next.js` `TypeScript` `Express` `Socket.io` `Tailwind`
 
